@@ -1305,26 +1305,6 @@
       "pageCount": 416,
       "spineColor": "crimson",
       "spineSize": "wide"
-    },
-    {
-      "id": "excellence-business-communication-chapter-4",
-      "slug": "excellence-business-communication-chapter-4",
-      "title": "Excellence in Business Communication: Chapter 4",
-      "author": "John V. Thill and Courtland L. Bovée",
-      "genreId": "nonfiction",
-      "genreLabel": "Non Fiction",
-      "year": "2023",
-      "description": "Chapter 4, “Communication Challenges in a Diverse, Global Marketplace,” from the 14th edition. It covers intercultural communication, cultural competency, global business cultures, and communication across diverse workplaces.",
-      "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/excellence-in-business-communication/P200000009814/9780137868544",
-      "sourceName": "Pearson",
-      "pdfPath": "https://drive.google.com/file/d/1pWg0WbgGH1xGgDyjSPCNBd91MNfEQxGk/preview",
-      "pdfDownloadUrl": "https://drive.google.com/uc?export=download&id=1pWg0WbgGH1xGgDyjSPCNBd91MNfEQxGk",
-      "pdfFilename": "Chapter4_Business_Communication.pdf",
-      "fileSizeBytes": 1703789,
-      "fileSizeLabel": "1.6 MB",
-      "pageCount": 51,
-      "spineColor": "ochre",
-      "spineSize": "medium"
     }
   ]
 }
