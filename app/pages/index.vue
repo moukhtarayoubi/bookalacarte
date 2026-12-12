@@ -198,7 +198,7 @@ function handleStageClick(event: MouseEvent) {
       data-scroll-reveal
       class="mx-auto mt-10 max-w-[62ch] px-4 text-center font-mono text-sm leading-relaxed text-cream-muted"
     >
-      <p>version 1.2.3</p>
+      <p>version 1.2.2</p>
     </footer>
 
     <BookModal :book="selectedBook" @close="closeBookModal" />
